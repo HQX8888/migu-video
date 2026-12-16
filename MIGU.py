@@ -156,12 +156,12 @@ def get_content(pid):
         {"description": "", "field_type": "string", "is_checked": 1, "key": "ClientId",
          "value": client_id, "not_None": 1, "schema": {"type": "string"}, "param_id": "clientid_new"}
     ]
-
-    if pid not in ["641886683", "641886773"]:
-        header_parameter.append({
-            "description": "", "field_type": "string", "is_checked": 1, "key": "appCode",
-            "value": "miguvideo_default_android", "not_None": 1, "schema": {"type": "string"}, "param_id": "appcode_new"
-        })
+# 取消追加 appCode 参数
+#    if pid not in ["641886683", "641886773"]:
+#        header_parameter.append({
+#            "description": "", "field_type": "string", "is_checked": 1, "key": "appCode",
+#            "value": "miguvideo_default_android", "not_None": 1, "schema": {"type": "string"}, "param_id": "appcode_new"
+#        })
 
     query_parameter = []
     for idx, p in enumerate(params_list):
